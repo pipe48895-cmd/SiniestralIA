@@ -1,0 +1,12 @@
+{
+    "include": ["."],
+    "exclude": ["venv", "__pycache__"],
+    "venvPath": ".",
+    "venv": "venv",
+    "pythonVersion": "3.14",
+    "pythonPlatform": "Windows",
+    "typeCheckingMode": "basic",
+    "useLibraryCodeForTypes": true,
+    "reportMissingImports": "warning",
+    "reportMissingModuleSource": "none"
+}
